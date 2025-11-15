@@ -6,9 +6,6 @@ target/
 *.war
 *.ear
 
-# Ejecutables nativos de Spring
-demo-spring
-
 # Ejecutables nativos de Quarkus
 demo-quarkus-1.0.0-SNAPSHOT-runner
 
